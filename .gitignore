@@ -4,3 +4,8 @@ DerivedData/
 *.xcuserstate
 xcuserdata/
 build/
+
+# Секреты
+.env
+.env.*
+!.env.example
